@@ -241,6 +241,13 @@
       "topic"
     ]
   },
+  "2601.09445": {
+    "first_seen": "2026-12-03T16:20:41+00:00",
+    "score": 6,
+    "tags": [
+      "topic"
+    ]
+  },
   "2601.11618": {
     "first_seen": "2026-10-14T18:23:29+00:00",
     "score": 9,
@@ -4782,6 +4789,27 @@
       "topic"
     ]
   },
+  "2612.02340": {
+    "first_seen": "2026-12-03T16:20:41+00:00",
+    "score": null,
+    "tags": [
+      "cites:belief-state-in-context"
+    ]
+  },
+  "2612.02679": {
+    "first_seen": "2026-12-03T16:20:41+00:00",
+    "score": 8,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.03224": {
+    "first_seen": "2026-12-03T16:20:41+00:00",
+    "score": 8,
+    "tags": [
+      "topic"
+    ]
+  },
   "s2:1eb7fac67af5e0fbbd63ed51296ffbd198f75585": {
     "first_seen": "2026-09-23T18:17:16+00:00",
     "score": null,
@@ -4877,6 +4905,13 @@
   },
   "s2:f780815c0f571ed8b72aaf21a9fdf69521126103": {
     "first_seen": "2026-06-27T15:16:41+00:00",
+    "score": null,
+    "tags": [
+      "cites:open-problems"
+    ]
+  },
+  "s2:fad254631184feb0e0d8d2afa4c156d90273e9f4": {
+    "first_seen": "2026-12-03T16:20:41+00:00",
     "score": null,
     "tags": [
       "cites:open-problems"
