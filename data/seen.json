@@ -4810,6 +4810,34 @@
       "topic"
     ]
   },
+  "2612.04866": {
+    "first_seen": "2026-12-04T21:51:05+00:00",
+    "score": 6,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.04920": {
+    "first_seen": "2026-12-04T21:51:05+00:00",
+    "score": 7,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.05505": {
+    "first_seen": "2026-12-04T21:51:05+00:00",
+    "score": 7,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.06321": {
+    "first_seen": "2026-12-04T21:51:05+00:00",
+    "score": 9,
+    "tags": [
+      "topic"
+    ]
+  },
   "s2:1eb7fac67af5e0fbbd63ed51296ffbd198f75585": {
     "first_seen": "2026-09-23T18:17:16+00:00",
     "score": null,
@@ -4887,6 +4915,13 @@
     "tags": [
       "cites:belief-state-geometry",
       "cites:constrained-belief-updates"
+    ]
+  },
+  "s2:d2919f1836f2a75b8e2dc711f3accb85467af1b4": {
+    "first_seen": "2026-12-04T21:51:05+00:00",
+    "score": null,
+    "tags": [
+      "cites:open-problems"
     ]
   },
   "s2:d4bc1618ee9bdd1b1037093c62b5541150357e7a": {
