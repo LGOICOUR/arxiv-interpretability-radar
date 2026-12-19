@@ -5121,6 +5121,13 @@
       "topic"
     ]
   },
+  "2612.29203": {
+    "first_seen": "2026-12-19T18:08:37+00:00",
+    "score": null,
+    "tags": [
+      "cites:open-problems"
+    ]
+  },
   "2612.29416": {
     "first_seen": "2026-12-18T18:41:47+00:00",
     "score": 7,
@@ -5190,6 +5197,13 @@
     "score": null,
     "tags": [
       "cites:open-problems"
+    ]
+  },
+  "s2:c22ebfa7617677d18ce4431e86d15626aaeeeea5": {
+    "first_seen": "2026-12-19T18:08:37+00:00",
+    "score": null,
+    "tags": [
+      "cites:belief-state-geometry"
     ]
   },
   "s2:cb24fc487002ea04128b70c73f8b97553e84ae79": {
