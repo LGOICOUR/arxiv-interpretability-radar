@@ -5401,6 +5401,13 @@
       "topic"
     ]
   },
+  "2612.43441": {
+    "first_seen": "2026-12-30T23:36:38+00:00",
+    "score": null,
+    "tags": [
+      "cites:belief-state-geometry"
+    ]
+  },
   "2612.44044": {
     "first_seen": "2026-12-29T21:07:10+00:00",
     "score": 6,
@@ -5411,6 +5418,20 @@
   "2612.44217": {
     "first_seen": "2026-12-29T21:07:10+00:00",
     "score": 8,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.45693": {
+    "first_seen": "2026-12-30T23:36:38+00:00",
+    "score": 6,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.47085": {
+    "first_seen": "2026-12-30T23:36:38+00:00",
+    "score": 7,
     "tags": [
       "topic"
     ]
@@ -5427,6 +5448,13 @@
     "score": null,
     "tags": [
       "cites:belief-state-geometry"
+    ]
+  },
+  "s2:5da0f42b22236cf96bfd423802531f3c4d849ba6": {
+    "first_seen": "2026-12-30T23:36:38+00:00",
+    "score": null,
+    "tags": [
+      "cites:open-problems"
     ]
   },
   "s2:67b5900953e4a5484664aac15cc7613dc7820c0a": {
