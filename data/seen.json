@@ -1556,6 +1556,13 @@
       "topic"
     ]
   },
+  "2606.21173": {
+    "first_seen": "2026-12-31T20:49:01+00:00",
+    "score": 6,
+    "tags": [
+      "topic"
+    ]
+  },
   "2606.21678": {
     "first_seen": "2026-06-23T16:40:55+00:00",
     "score": 6,
@@ -5434,6 +5441,34 @@
     "score": 7,
     "tags": [
       "topic"
+    ]
+  },
+  "2612.47086": {
+    "first_seen": "2026-12-31T20:49:01+00:00",
+    "score": 7,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.47696": {
+    "first_seen": "2026-12-31T20:49:01+00:00",
+    "score": null,
+    "tags": [
+      "cites:belief-state-geometry"
+    ]
+  },
+  "2612.48188": {
+    "first_seen": "2026-12-31T20:49:01+00:00",
+    "score": null,
+    "tags": [
+      "cites:belief-state-geometry"
+    ]
+  },
+  "2612.48528": {
+    "first_seen": "2026-12-31T20:49:01+00:00",
+    "score": null,
+    "tags": [
+      "author:Aaron Mueller"
     ]
   },
   "s2:1eb7fac67af5e0fbbd63ed51296ffbd198f75585": {
