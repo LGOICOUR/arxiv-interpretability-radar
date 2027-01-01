@@ -458,6 +458,13 @@
       "topic"
     ]
   },
+  "2604.06155": {
+    "first_seen": "2027-01-01T21:12:26+00:00",
+    "score": 6,
+    "tags": [
+      "topic"
+    ]
+  },
   "2604.06374": {
     "first_seen": "2026-08-05T16:03:31+00:00",
     "score": 6,
@@ -680,6 +687,13 @@
     "score": null,
     "tags": [
       "cites:belief-state-geometry"
+    ]
+  },
+  "2605.18847": {
+    "first_seen": "2027-01-01T21:12:26+00:00",
+    "score": 8,
+    "tags": [
+      "topic"
     ]
   },
   "2605.18882": {
@@ -5469,6 +5483,20 @@
     "score": null,
     "tags": [
       "author:Aaron Mueller"
+    ]
+  },
+  "2612.49388": {
+    "first_seen": "2027-01-01T21:12:26+00:00",
+    "score": 8,
+    "tags": [
+      "topic"
+    ]
+  },
+  "2612.49786": {
+    "first_seen": "2027-01-01T21:12:26+00:00",
+    "score": 8,
+    "tags": [
+      "topic"
     ]
   },
   "s2:1eb7fac67af5e0fbbd63ed51296ffbd198f75585": {
